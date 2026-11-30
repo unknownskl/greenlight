@@ -7060,10 +7060,10 @@ fsevents@2.3.3, fsevents@~2.3.2, fsevents@~2.3.3:
   resolved "https://registry.yarnpkg.com/fsevents/-/fsevents-2.3.3.tgz#cac6407785d03675a2a5e1a5305c697b347d90d6"
   integrity sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==
 
-fumadocs-core@^16.19.5:
-  version "16.19.5"
-  resolved "https://registry.yarnpkg.com/fumadocs-core/-/fumadocs-core-16.19.5.tgz#e038eab6779b3952fb61c3b85219d8207a8990b2"
-  integrity sha512-Y7dZ02UF1AUda90EUwCOO5em+SuHqfsCfu8mqgrc55K8jbfH1TuZwky1msM+NR/bAjNwJSEZJ/dVONgg9m6nwQ==
+fumadocs-core@^16.19.7:
+  version "16.19.7"
+  resolved "https://registry.yarnpkg.com/fumadocs-core/-/fumadocs-core-16.19.7.tgz#dba74ec8cb8cc1b1f18858db31618eea70aa9059"
+  integrity sha512-gLbdo7sMAoJXAS6XDbHd00xS2O7Y3Xf9EvxWvuPx8Ypb+5GFFBE738eo6ZCUqci7YvTNpW1MEW3jSj8TaZ3ONg==
   dependencies:
     "@fumari/image-size" "^0.1.1"
     acorn "^8.19.0"
@@ -7128,10 +7128,10 @@ fumadocs-typescript@^5.6.2:
     typescript "7.1.0-beta"
     unified "^11.0.5"
 
-fumadocs-ui@^16.19.5:
-  version "16.19.5"
-  resolved "https://registry.yarnpkg.com/fumadocs-ui/-/fumadocs-ui-16.19.5.tgz#8fa6950d473f555fe426305f3ba1a5e683da4085"
-  integrity sha512-PQT5P4F5AS6JyFl0Q9AIL7ohiC40tWwRsRDzaP+KHAbjSXlhO/QLf9Zg8WWKxH/tGvuznUIwJVbdIWGvJiRdbA==
+fumadocs-ui@^16.19.7:
+  version "16.19.7"
+  resolved "https://registry.yarnpkg.com/fumadocs-ui/-/fumadocs-ui-16.19.7.tgz#7cee1a4c20220c96848315cdd4c24b87e47bbb5f"
+  integrity sha512-agPFkyAvQQxC1jah0mcq6cFVpZFwYEGKROpl87r1HXfax0hidv92vnAG5chimzsoOxbUwc+CQGEosNl8v7CJ/A==
   dependencies:
     "@fuma-translate/react" "^1.0.2"
     "@fumadocs/tailwind" "0.1.5"
