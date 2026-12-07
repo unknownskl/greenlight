@@ -7060,10 +7060,10 @@ fsevents@2.3.3, fsevents@~2.3.2, fsevents@~2.3.3:
   resolved "https://registry.yarnpkg.com/fsevents/-/fsevents-2.3.3.tgz#cac6407785d03675a2a5e1a5305c697b347d90d6"
   integrity sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw==
 
-fumadocs-core@^16.19.7:
-  version "16.19.7"
-  resolved "https://registry.yarnpkg.com/fumadocs-core/-/fumadocs-core-16.19.7.tgz#dba74ec8cb8cc1b1f18858db31618eea70aa9059"
-  integrity sha512-gLbdo7sMAoJXAS6XDbHd00xS2O7Y3Xf9EvxWvuPx8Ypb+5GFFBE738eo6ZCUqci7YvTNpW1MEW3jSj8TaZ3ONg==
+fumadocs-core@^16.19.10:
+  version "16.19.10"
+  resolved "https://registry.yarnpkg.com/fumadocs-core/-/fumadocs-core-16.19.10.tgz#9e7344c63b6bd6fe5f4f88501ebf8963f8460c8c"
+  integrity sha512-4+YCEJRbgIGKpDXxNoRR/KK0CfF4aiHHs6dVp1rGrgb1JOAB0bPtfGAYGQTokkYoSaILP8ew8XLlxr0N9YMnsA==
   dependencies:
     "@fumari/image-size" "^0.1.1"
     acorn "^8.19.0"
@@ -7087,10 +7087,10 @@ fumadocs-core@^16.19.7:
     yaml "^2.9.1"
     zbsearch "^4.0.2"
 
-fumadocs-mdx@^15.6.4:
-  version "15.6.4"
-  resolved "https://registry.yarnpkg.com/fumadocs-mdx/-/fumadocs-mdx-15.6.4.tgz#90cc1c4112dd9ba31aa89b0b012ddf706d7c798e"
-  integrity sha512-b5z5GjDxDzdc9K1/HwAL6X77xj0ddinJ5FJFXeIxYCRRQq2rqSFNTNAd2fo2UmQnr87jkuE25+o5iAV0mg48lw==
+fumadocs-mdx@^15.6.5:
+  version "15.6.5"
+  resolved "https://registry.yarnpkg.com/fumadocs-mdx/-/fumadocs-mdx-15.6.5.tgz#b686adbd214dc7e4fd8ea56e8df378e3c73eb8d0"
+  integrity sha512-DUn/ehk4XTWBizNiBE2U/lBhkuODlscvUnojG2XnjPYkske/vmw80amj9NhC3Ryq6PmgVqAk7mkgUAfrM9enag==
   dependencies:
     "@mdx-js/mdx" "^3.1.1"
     "@standard-schema/spec" "^1.1.0"
@@ -7115,10 +7115,10 @@ fumadocs-mdx@^15.6.4:
     yuku-analyzer "^0.19.0"
     zod "^4.6.7"
 
-fumadocs-typescript@^5.6.2:
-  version "5.6.2"
-  resolved "https://registry.yarnpkg.com/fumadocs-typescript/-/fumadocs-typescript-5.6.2.tgz#b2dc816cee22b6c5115c12c5bd7824409bc6a622"
-  integrity sha512-DUElDUbBTaJVkfw6BgbPUoQqxYhlXFxM0vU6xFPwhoheyFwpw6vcWxBl6ob9r3jmz3lLBPkQ+4pGOve7YqU61g==
+fumadocs-typescript@^5.6.4:
+  version "5.6.4"
+  resolved "https://registry.yarnpkg.com/fumadocs-typescript/-/fumadocs-typescript-5.6.4.tgz#553f43d82d99409104ee0044f92899012b060837"
+  integrity sha512-ddO7eO9y+U1EH0VKlPxZwSUsNwjt1VbbNfqCbBZ/VqF5+wNzC3c7Q9Gt7GDaSbF3r8IQ5gbuGAJFyejrOXOCfw==
   dependencies:
     estree-util-value-to-estree "^3.5.0"
     hast-util-to-estree "^3.1.3"
@@ -7128,10 +7128,10 @@ fumadocs-typescript@^5.6.2:
     typescript "7.1.0-beta"
     unified "^11.0.5"
 
-fumadocs-ui@^16.19.7:
-  version "16.19.7"
-  resolved "https://registry.yarnpkg.com/fumadocs-ui/-/fumadocs-ui-16.19.7.tgz#7cee1a4c20220c96848315cdd4c24b87e47bbb5f"
-  integrity sha512-agPFkyAvQQxC1jah0mcq6cFVpZFwYEGKROpl87r1HXfax0hidv92vnAG5chimzsoOxbUwc+CQGEosNl8v7CJ/A==
+fumadocs-ui@^16.19.10:
+  version "16.19.10"
+  resolved "https://registry.yarnpkg.com/fumadocs-ui/-/fumadocs-ui-16.19.10.tgz#883a5b80ec87818362cb8088fa2a7cd8b4bfaffb"
+  integrity sha512-B3xnG4lthYB/iOVk0mC8OVqskjJFyscKr4PBLmsHvwaZ8bkZIdXkc6q3ciozdlsPQ0LcQtttdfRyZJWjrKQ6rQ==
   dependencies:
     "@fuma-translate/react" "^1.0.2"
     "@fumadocs/tailwind" "0.1.5"
