@@ -4041,105 +4041,210 @@
   resolved "https://registry.yarnpkg.com/@typescript/typescript-aix-ppc64/-/typescript-aix-ppc64-7.1.0-beta.tgz#b93ac9838474487c4a4b39888f60977d9966f59b"
   integrity sha512-DXDG+jIWxBHGdoO70tcHON33rCnSzsEZj9P13oyf/r/KEGIo6awsdSNVNjAw0uMwEpqRu75IrgCcW58YcVkZHg==
 
+"@typescript/typescript-aix-ppc64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-aix-ppc64/-/typescript-aix-ppc64-7.1.2.tgz#27a5144eef48a58497c3e04aee84222449a18271"
+  integrity sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==
+
 "@typescript/typescript-android-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-android-arm64/-/typescript-android-arm64-7.1.0-beta.tgz#73029945f5dc0df81fe26048d4c21078fd61ad03"
   integrity sha512-UZx6PxoQavuvaVTrSf3aw0Oy/J/uJpRylipA0kzc038jMvZXh0UtE8vnQp20FqtdgD5bhXZ0aJrRJyoTSUO58Q==
+
+"@typescript/typescript-android-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-android-arm64/-/typescript-android-arm64-7.1.2.tgz#e4e8f406ea46a0ead3d289b51a5311a34d2745fc"
+  integrity sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==
 
 "@typescript/typescript-darwin-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.1.0-beta.tgz#1975e558730f6bd5e242f1fb539aa9cc53db5dd9"
   integrity sha512-q7mxblcyX0E7hXsY4k+Q6KWKK5mGmfVq+BDesdTgRVgjodk27aIxER77Zyj9+TgSTlCje8F7+JM6f6hl2BuNdw==
 
+"@typescript/typescript-darwin-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.1.2.tgz#bbc2852a1a51500d42ceac77c0d16ed1bca1e5ce"
+  integrity sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==
+
 "@typescript/typescript-darwin-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-x64/-/typescript-darwin-x64-7.1.0-beta.tgz#14ab4196e8ad0816b8ecf0f3aff13c124d5d1187"
   integrity sha512-D5EYqG5Wm/guw9+0j8+Mn1Jbr/gfS/VtFTuoH8PJtFbcqeDaQGMulc7SW8q51QG6Y3wGOGX3nbsTOw6fIKWWAA==
+
+"@typescript/typescript-darwin-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-x64/-/typescript-darwin-x64-7.1.2.tgz#ff58c40e9b3cb827e8ba362881995ead3b622608"
+  integrity sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==
 
 "@typescript/typescript-freebsd-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-arm64/-/typescript-freebsd-arm64-7.1.0-beta.tgz#bc9a17fe8b87664976a86115f0e7adfb5a8dd980"
   integrity sha512-9A0XX0tcnH9qPdolSKKzSjTb93dlB0UEcAJbHYEsrFX2fkFNSum9+dvkQQJ9vLc+7vxHetDPujq9Qe6wx+Xhow==
 
+"@typescript/typescript-freebsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-arm64/-/typescript-freebsd-arm64-7.1.2.tgz#a09be36f46741967542ee4cdd7ee242895a1854b"
+  integrity sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==
+
 "@typescript/typescript-freebsd-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-x64/-/typescript-freebsd-x64-7.1.0-beta.tgz#c83dd40e5af41d98a8a65629f88a0d43109ef88d"
   integrity sha512-EDf/dBHfY0TxX3NmUTek0hbffeyZlh3+ls6WQW3ICB8vYxwYLFnzg7wkgEUvl9eRlpiJ/nmc2S8arPMzINJ7rg==
+
+"@typescript/typescript-freebsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-x64/-/typescript-freebsd-x64-7.1.2.tgz#d4958a32f652dee556f4f29d76d3ce53e9366ab8"
+  integrity sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==
 
 "@typescript/typescript-linux-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm64/-/typescript-linux-arm64-7.1.0-beta.tgz#e1f5141e77f6aba38e72c39270521caad71aae30"
   integrity sha512-hNqQBgQ5b5oGqN76QqbAU6CwYhJZ6iOcWc2kPTUs2OentgpxZktETziH6KIyRFJPaiBncognwn2ZLu3DNhHiWw==
 
+"@typescript/typescript-linux-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm64/-/typescript-linux-arm64-7.1.2.tgz#a5212d732671f253dbccbed4c0c65334bc91d934"
+  integrity sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==
+
 "@typescript/typescript-linux-arm@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm/-/typescript-linux-arm-7.1.0-beta.tgz#43e654f2cc42ddbec946b283402c05699e1ec5c3"
   integrity sha512-AvN9HmzOQh46G4312ooSgMHhbB7DtnLwg8D9mo324X49B7weMwtJrBG1MxT9IyI8kzDd7YRtW+1hWGun7WG7Qw==
+
+"@typescript/typescript-linux-arm@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm/-/typescript-linux-arm-7.1.2.tgz#335dac19663afed707437e0d278ac57ab100f3a0"
+  integrity sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==
 
 "@typescript/typescript-linux-loong64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-loong64/-/typescript-linux-loong64-7.1.0-beta.tgz#8ce10e7e4e6276cc552d142fec9a7e2b5afa101f"
   integrity sha512-xbUustlBrFflt2pNEyG5ye+d4WGPc/rfr2xK29MXeobPSw297JqwuKRrvbKM5o3fE/eUM/c+urVm6jQ3IaMVTw==
 
+"@typescript/typescript-linux-loong64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-loong64/-/typescript-linux-loong64-7.1.2.tgz#dd0dcc00dac9359aa1d15dcf5a926b285befa08d"
+  integrity sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==
+
 "@typescript/typescript-linux-mips64el@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-mips64el/-/typescript-linux-mips64el-7.1.0-beta.tgz#90a5a3084cc3b4b53f8bd9e509b7cd555a71ea8d"
   integrity sha512-fS4/G7/0bXZ3NSq3nBMAXyg65I3tO4S7j08VNQ2g1aNC/qq79gE7Qne1BNjVsjMFfHBVBFjQYoTQCjmVU2iFlg==
+
+"@typescript/typescript-linux-mips64el@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-mips64el/-/typescript-linux-mips64el-7.1.2.tgz#f7f38caf6cbe435372753d9735e5540ae677d185"
+  integrity sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==
 
 "@typescript/typescript-linux-ppc64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-ppc64/-/typescript-linux-ppc64-7.1.0-beta.tgz#07e60535a5ecb7fdd1d54d47b70b2c4fc4c0cf82"
   integrity sha512-0upCCxYPX8X6gOwkvfv+Ee7/ufyy7k97mTrGE0e5BxLlnUEa+w+rtgnv2dsKcxFdwdeZYVlZKCqgN/xCBV08+A==
 
+"@typescript/typescript-linux-ppc64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-ppc64/-/typescript-linux-ppc64-7.1.2.tgz#be9904541c0fa24ce4f9ed360ad88d4248659880"
+  integrity sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==
+
 "@typescript/typescript-linux-riscv64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-riscv64/-/typescript-linux-riscv64-7.1.0-beta.tgz#2ba7873b3a5a597c4408d883b5103c813f96ea81"
   integrity sha512-0jKU9YRgOPRgiy5V/UWv37kB53PaTpIbwGCbbOMUPPAkrjVRNOIAJaz7Wa7s3H7mdDebX1LopUEPEJR+7Xa7zg==
+
+"@typescript/typescript-linux-riscv64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-riscv64/-/typescript-linux-riscv64-7.1.2.tgz#3a76706fedf0c40f5ea6ddb79402e948a878d717"
+  integrity sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==
 
 "@typescript/typescript-linux-s390x@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-s390x/-/typescript-linux-s390x-7.1.0-beta.tgz#2f3746115c227f3bffa275e744336e5ca4b13fb6"
   integrity sha512-j+d04s2kxaPQh6DLPb01sknAQfzsrdSZy15jBRHyLEZoaaQ19dVjbFRlkNVvYwUG7ZdP8+y5b/7RmPxdtHUKdQ==
 
+"@typescript/typescript-linux-s390x@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-s390x/-/typescript-linux-s390x-7.1.2.tgz#f4c53554545c1a4b27fe7e976b4f2d6ebcd0f365"
+  integrity sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==
+
 "@typescript/typescript-linux-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.1.0-beta.tgz#5a8fbfcace1010b8c8a3b38df93c0444d3fef05b"
   integrity sha512-kcD51ihf+pnI5KT4uQQYG04OpwznaZYBlIQhDhl8fflFd27NktxXsUeguxZyvUMyWfum7IF2bBS6Jv7ox0AgFQ==
+
+"@typescript/typescript-linux-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.1.2.tgz#952e82ed7731ba04f8ed0f4eb6bb05908ad1466e"
+  integrity sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==
 
 "@typescript/typescript-netbsd-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-arm64/-/typescript-netbsd-arm64-7.1.0-beta.tgz#866b251f6717d05710fb99be1576dbc5b0b3bf07"
   integrity sha512-8W85YyoGK+rgGoSU9jJQUpELbrKcZcbdJk2jPNQ6UKDKI7ryPlPFTrV2jCE5RQuv4Tt96hMDTc33s4YfRrLFBA==
 
+"@typescript/typescript-netbsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-arm64/-/typescript-netbsd-arm64-7.1.2.tgz#ad0f160860fbce02bdb4cdd885f9b325d3a21978"
+  integrity sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==
+
 "@typescript/typescript-netbsd-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-x64/-/typescript-netbsd-x64-7.1.0-beta.tgz#db95606d828654aefb376c56ed79d3208dcf726c"
   integrity sha512-iGsTE0ve2PG0AcyZinwAR0LnGEZhu/y4dceS0hZsYCaKdYETvQtvtlNWlmYKempsBr6C7Il7dMXHVk+VFm9u0g==
+
+"@typescript/typescript-netbsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-x64/-/typescript-netbsd-x64-7.1.2.tgz#a455acebdb0b19ac2a398f6350062710ce53325f"
+  integrity sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==
 
 "@typescript/typescript-openbsd-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-arm64/-/typescript-openbsd-arm64-7.1.0-beta.tgz#38be03c0362cdbd51ec1bde5a270036875557a69"
   integrity sha512-Z2FERdHB9fAKI+KGqdWn04O7uNlnB+VYiEm6INE1aZuzzLNd3KBqQ6IpKUJF2ny4GigGU6nVu75XD9tAUODPng==
 
+"@typescript/typescript-openbsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-arm64/-/typescript-openbsd-arm64-7.1.2.tgz#3eb25211d111db77fdb768507cad2e0b2f42a876"
+  integrity sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==
+
 "@typescript/typescript-openbsd-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-x64/-/typescript-openbsd-x64-7.1.0-beta.tgz#9d2145b66aab98aca275a7432bbed474b12c87d4"
   integrity sha512-NVG3qeyCq/rJEOhaRjR3LsWgjrjo5vJW25omVLeHAVnpKIG4pE4cenwwKGR06DiJ1s0QTOymcJeKXMEpsiNBVg==
+
+"@typescript/typescript-openbsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-x64/-/typescript-openbsd-x64-7.1.2.tgz#dc5b7d7872c2d937766afd27aab2d2c1afe83592"
+  integrity sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==
 
 "@typescript/typescript-sunos-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-sunos-x64/-/typescript-sunos-x64-7.1.0-beta.tgz#67e647d693fa7979af61c542ac6238c69c16ec5c"
   integrity sha512-ovAdoWXEn2B5/fyWG69pLU3FWmQwPWOjQV5TFbcxtpnOv+R3g8ySGHl1NYRq7Lb/GYdFDvaGcZ+SiU7iKuiMsA==
 
+"@typescript/typescript-sunos-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-sunos-x64/-/typescript-sunos-x64-7.1.2.tgz#d80fd9d825d049c1716e6b4a25536509abec5ce9"
+  integrity sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==
+
 "@typescript/typescript-win32-arm64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-arm64/-/typescript-win32-arm64-7.1.0-beta.tgz#b968df8081ac5022f5b606164b7809f2c7f2a51d"
   integrity sha512-lJbo71IEOfL7ZZIZnArRaOLqjn9BAfoSzyUQn0aSjfSpDZL4ru0afUsdBfo6PQEjD6ssdmi0n/RwaPADX6bsvQ==
 
+"@typescript/typescript-win32-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-arm64/-/typescript-win32-arm64-7.1.2.tgz#ac9df1a3f939986842446aec03d627f878d92bdc"
+  integrity sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==
+
 "@typescript/typescript-win32-x64@7.1.0-beta":
   version "7.1.0-beta"
   resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.1.0-beta.tgz#99c321d3877e44e95e414165292eb95769c048c9"
   integrity sha512-UKcHvbybY2tDTvFW2b1vwiAvDlIRooo69lh8CXWVhOQejcvpM5+IgbiFW9EIwR5Wi5X/v+BdN7gdWbigBuJ3rw==
+
+"@typescript/typescript-win32-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.1.2.tgz#0d902a22b801755e3a78800816bbeb8276f1b4ec"
+  integrity sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==
 
 "@ungap/structured-clone@^1.0.0":
   version "1.3.1"
@@ -12096,7 +12201,7 @@ typescript-eslint@^8.56.0, typescript-eslint@^8.67.0:
     "@typescript-eslint/typescript-estree" "8.75.0"
     "@typescript-eslint/utils" "8.75.0"
 
-typescript@5.9.3, typescript@^5.5.2, typescript@^5.7.3, typescript@^5.9.3:
+typescript@5.9.3:
   version "5.9.3"
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.9.3.tgz#5b4f59e15310ab17a216f5d6cf53ee476ede670f"
   integrity sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==
@@ -12127,6 +12232,33 @@ typescript@7.1.0-beta:
     "@typescript/typescript-sunos-x64" "7.1.0-beta"
     "@typescript/typescript-win32-arm64" "7.1.0-beta"
     "@typescript/typescript-win32-x64" "7.1.0-beta"
+
+typescript@^7.1.2:
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-7.1.2.tgz#b78526b9895c0c21b4853a4c2ac5330f970b5867"
+  integrity sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==
+  optionalDependencies:
+    "@typescript/typescript-aix-ppc64" "7.1.2"
+    "@typescript/typescript-android-arm64" "7.1.2"
+    "@typescript/typescript-darwin-arm64" "7.1.2"
+    "@typescript/typescript-darwin-x64" "7.1.2"
+    "@typescript/typescript-freebsd-arm64" "7.1.2"
+    "@typescript/typescript-freebsd-x64" "7.1.2"
+    "@typescript/typescript-linux-arm" "7.1.2"
+    "@typescript/typescript-linux-arm64" "7.1.2"
+    "@typescript/typescript-linux-loong64" "7.1.2"
+    "@typescript/typescript-linux-mips64el" "7.1.2"
+    "@typescript/typescript-linux-ppc64" "7.1.2"
+    "@typescript/typescript-linux-riscv64" "7.1.2"
+    "@typescript/typescript-linux-s390x" "7.1.2"
+    "@typescript/typescript-linux-x64" "7.1.2"
+    "@typescript/typescript-netbsd-arm64" "7.1.2"
+    "@typescript/typescript-netbsd-x64" "7.1.2"
+    "@typescript/typescript-openbsd-arm64" "7.1.2"
+    "@typescript/typescript-openbsd-x64" "7.1.2"
+    "@typescript/typescript-sunos-x64" "7.1.2"
+    "@typescript/typescript-win32-arm64" "7.1.2"
+    "@typescript/typescript-win32-x64" "7.1.2"
 
 ufo@^1.6.3:
   version "1.6.4"
