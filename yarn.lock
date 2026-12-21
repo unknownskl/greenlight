@@ -3515,10 +3515,10 @@
   resolved "https://registry.yarnpkg.com/@trpc/server/-/server-11.17.0.tgz#62e92adb65b59cad432d39d6c9f034a8d3fc8802"
   integrity sha512-jbAOUe0PpUTCYqziyu+8vYXZdDXPudZgnEhWCQ2NjKnVEjfE93RqHTt1oycZJv/HNf51YlRXfEEwSIAbb161rw==
 
-"@trpc/tanstack-react-query@^11.18.0":
-  version "11.18.0"
-  resolved "https://registry.yarnpkg.com/@trpc/tanstack-react-query/-/tanstack-react-query-11.18.0.tgz#bb9656a2334644ce64878564f661f414568c2d4a"
-  integrity sha512-dm5xIlN0SEzJAbQ34EHdb1Kgd/zWZ63ZMviQEw3WCWCIPz8MjLKAhquncPcn+YxFUJa+Qi4qatdGFymmM4HmAQ==
+"@trpc/tanstack-react-query@^11.37.1":
+  version "11.37.1"
+  resolved "https://registry.yarnpkg.com/@trpc/tanstack-react-query/-/tanstack-react-query-11.37.1.tgz#209577c0f90c9878087a69bed1e6592b6e2e834b"
+  integrity sha512-1MyuAwRoIwXQCWZS9f5Dt9sn0yPaH7VEeOMT8OAes10q6KncUoS5qD97x/aSPw81rljk9CGEuWNhduh62GXhhQ==
 
 "@tufjs/canonical-json@2.0.0":
   version "2.0.0"
