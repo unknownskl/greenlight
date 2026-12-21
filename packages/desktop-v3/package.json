@@ -20,17 +20,17 @@
   "dependencies": {
     "@trpc/client": "^11.17.0",
     "@trpc/server": "^11.17.0",
-    "@trpc/tanstack-react-query": "^11.18.0",
+    "@trpc/tanstack-react-query": "^11.37.1",
     "electron-serve": "^3.0.0",
     "electron-store": "^12.0.0",
     "react-qr-code": "^2.2.0",
-    "wrangler": "^4.140.0"
+    "wrangler": "^4.168.0"
   },
   "devDependencies": {
     "@greenlight/platform": "*",
     "@tailwindcss/postcss": "^4.2.2",
     "@types/node": "^25.9.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "electron": "43.2.0",
     "electron-builder": "^26.8.1",
     "next": "^16.2.1",
