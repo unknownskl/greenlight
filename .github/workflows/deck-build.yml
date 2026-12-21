@@ -3,9 +3,8 @@ name: Steam Deck build
 # Builds the Flatpak bundle (same app id as the Flathub version, so it replaces it) and publishes it
 # together with the update script as a GitHub release. Run on every push to the `deck` branch.
 on:
-  push:
-    branches:
-      - deck
+  # No build on a push to `deck`: the releases are built from `deck-next` (a build from here would publish the older
+  # translator as the latest release)
   workflow_dispatch:
 
 permissions:
