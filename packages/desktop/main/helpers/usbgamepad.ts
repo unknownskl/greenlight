@@ -11,7 +11,7 @@ const GIP_PROTOCOL = 0xd0
  * macOS only ships a driver for Microsoft's own Xbox controllers. Let the renderer talk to the
  * other ones over WebUSB, see renderer/lib/usbgamepad.ts. Other platforms have working drivers.
  */
-export default () => {
+export default function allowUsbGamepads() {
     if(process.platform !== 'darwin') {
         return
     }

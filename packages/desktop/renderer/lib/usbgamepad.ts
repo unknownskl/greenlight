@@ -4,14 +4,47 @@
  *
  * The main process only grants access to such devices on macOS, see main/helpers/usbgamepad.ts.
  */
-import { BUTTON_COUNT, BUTTON_NEXUS, GIP_INTERFACE, GipInput, initPackets, parsePacket, rumblePacket } from './gip'
+import { BUTTON_COUNT, GIP_INTERFACE, GipInput, initPackets, parsePacket, rumblePacket } from './gip'
 
 const SCAN_INTERVAL = 2000
 const MAX_GAMEPADS = 4
 const NO_RUMBLE = { strong: 0, weak: 0, leftTrigger: 0, rightTrigger: 0 }
 
-// WebUSB is not part of the TypeScript DOM library
-type UsbDevice = any
+// WebUSB is not part of the TypeScript DOM library. These are the parts used here.
+interface UsbEndpoint {
+    endpointNumber: number;
+    direction: 'in' | 'out';
+    packetSize: number;
+}
+
+interface UsbAlternate {
+    alternateSetting: number;
+    interfaceClass: number;
+    interfaceSubclass: number;
+    interfaceProtocol: number;
+    endpoints: UsbEndpoint[];
+}
+
+interface UsbConfiguration {
+    configurationValue: number;
+    interfaces: { interfaceNumber: number, alternates: UsbAlternate[] }[];
+}
+
+interface UsbDevice {
+    productName?: string;
+    vendorId: number;
+    productId: number;
+    configuration: UsbConfiguration | null;
+    configurations: UsbConfiguration[];
+    open(): Promise<void>;
+    close(): Promise<void>;
+    selectConfiguration(configurationValue: number): Promise<void>;
+    claimInterface(interfaceNumber: number): Promise<void>;
+    selectAlternateInterface(interfaceNumber: number, alternateSetting: number): Promise<void>;
+    clearHalt(direction: 'in' | 'out', endpointNumber: number): Promise<void>;
+    transferIn(endpointNumber: number, length: number): Promise<{ data?: DataView, status: string }>;
+    transferOut(endpointNumber: number, data: Uint8Array): Promise<unknown>;
+}
 
 function findGipInterface(device: UsbDevice) {
     for(const configuration of device.configurations) {
@@ -43,7 +76,7 @@ class UsbGamepad {
     private _timestamp = 0
     private _rumbleTimeout: ReturnType<typeof setTimeout> | undefined
 
-    constructor(private _device: UsbDevice) {}
+    constructor(private readonly _device: UsbDevice) {}
 
     // Resolves once the controller is initialized. onClosed is called when it goes away afterwards.
     async open(onClosed: () => void) {
@@ -63,10 +96,10 @@ class UsbGamepad {
             this.connected = true
             this.readLoop(target.endpointIn).catch((error) => {
                 console.log('USB gamepad stopped:', error)
-            }).finally(() => {
+            }).finally(async () => {
                 this.connected = false
                 clearTimeout(this._rumbleTimeout)
-                this.close()
+                await this.close()
                 onClosed()
             })
 
@@ -99,7 +132,7 @@ class UsbGamepad {
         }
     }
 
-    private async readLoop(endpoint) {
+    private async readLoop(endpoint: UsbEndpoint) {
         while(this.connected) {
             const result = await this._device.transferIn(endpoint.endpointNumber, endpoint.packetSize)
 

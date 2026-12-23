@@ -25,7 +25,6 @@ const TRIGGER_MAX = 1023
 export const GIP_INTERFACE = { classCode: 0xff, subclassCode: 0x47, protocolCode: 0xd0 }
 
 export const BUTTON_COUNT = 17
-export const BUTTON_NEXUS = 16
 
 export interface GipInput {
     // Ordered as the W3C "standard" gamepad mapping, without the Nexus button
