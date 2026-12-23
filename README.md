@@ -17,6 +17,7 @@ _DISCLAIMER: Greenlight is not affiliated with Microsoft, Xbox or Moonlight. All
 
 - Stream video and audio from the Xbox One and Xbox Series
 - Support for gamepad controls
+- Support for wired third-party Xbox One and Xbox Series controllers on macOS
 - Supports rumble on xCloud
 - Keyboard controls
 - Build-in online friends list
