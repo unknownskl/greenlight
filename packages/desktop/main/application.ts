@@ -3,6 +3,7 @@ import serve from 'electron-serve'
 import Store from 'electron-store'
 import Debug from 'debug'
 import { createWindow, xboxWorker, updater } from './helpers'
+import allowUsbGamepads from './helpers/usbgamepad'
 import Authentication from './authentication'
 import Ipc from './ipc'
 import WebUI from './webui'
@@ -127,6 +128,7 @@ export default class Application {
 
             this.log('electron', __filename+'[loadApplicationDefaults()] Electron has been fully loaded. Ready to open windows')
 
+            allowUsbGamepads()
             this.openMainWindow()
 
             // Check authentication

@@ -9,6 +9,7 @@ import Footer from '../components/footer'
 import Auth from '../components/auth'
 import SidebarFriends from '../components/sidebar/friends'
 import '../lib/i18n'
+import { startUsbGamepads } from '../lib/usbgamepad'
 
 import { UserProvider } from '../context/userContext'
 import { LanguageProvider } from '../context/languageContext'
@@ -37,6 +38,8 @@ export default function MyApp({ Component, pageProps }) {
     const [isLoading, setIsLoading] = React.useState(false)
 
     React.useEffect(() => {
+        startUsbGamepads()
+
         Ipc.send('app', 'loadCachedUser').then((user) => {
             setPrevUserState({
                 signedIn: user.signedIn,
